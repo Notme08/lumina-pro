@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .ribbon-1 {
+        transform-origin: 960px 540px;
+        animation: glide1 8.5s ease-in-out infinite alternate;
+      }
+      .ribbon-2 {
+        transform-origin: 500px 420px;
+        animation: glide2 10s ease-in-out infinite alternate;
+      }
+      .ribbon-3 {
+        transform-origin: 1200px 260px;
+        animation: glide3 9.2s ease-in-out infinite alternate;
+      }
+      .ribbon-4 {
+        transform-origin: 1450px 180px;
+        animation: glide4 7.8s ease-in-out infinite alternate;
+      }
+      .ribbon-5 {
+        transform-origin: 1680px 140px;
+        animation: glide5 11s ease-in-out infinite alternate;
+      }
+      .ribbon-6 {
+        transform-origin: 1100px 760px;
+        animation: glide6 8.8s ease-in-out infinite alternate;
+      }
+      .ribbon-7 {
+        transform-origin: 480px 980px;
+        animation: glide7 9.6s ease-in-out infinite alternate;
+      }
+
+      @keyframes glide1 {
+        0%   { transform: translate(-40px, -25px) rotate(-1.2deg); }
+        100% { transform: translate(55px, 35px) rotate(1.4deg); }
+      }
+      @keyframes glide2 {
+        0%   { transform: translate(-55px, 28px) rotate(1.5deg); }
+        100% { transform: translate(65px, -32px) rotate(-1.6deg); }
+      }
+      @keyframes glide3 {
+        0%   { transform: translate(45px, -30px) rotate(-1.8deg); }
+        100% { transform: translate(-60px, 40px) rotate(1.6deg); }
+      }
+      @keyframes glide4 {
+        0%   { transform: translate(-45px, -35px) rotate(1.8deg); }
+        100% { transform: translate(60px, 38px) rotate(-1.8deg); }
+      }
+      @keyframes glide5 {
+        0%   { transform: translate(50px, 20px) rotate(-2deg); }
+        100% { transform: translate(-55px, -35px) rotate(1.8deg); }
+      }
+      @keyframes glide6 {
+        0%   { transform: translate(65px, 35px) rotate(1.4deg); }
+        100% { transform: translate(-70px, -40px) rotate(-1.5deg); }
+      }
+      @keyframes glide7 {
+        0%   { transform: translate(-60px, 30px) rotate(-1.4deg); }
+        100% { transform: translate(75px, -28px) rotate(1.6deg); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ribbon-1, .ribbon-2, .ribbon-3, .ribbon-4,
+        .ribbon-5, .ribbon-6, .ribbon-7 {
+          animation: none;
+        }
+      }
+    </style>
+
+    <!-- Soft realistic 3D paper/silk drop shadows -->
+    <filter id="shadowDown" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.13" />
+    </filter>
+    <filter id="shadowUp" x="-15%" y="-25%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="-16" stdDeviation="22" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+    <filter id="shadowDiag" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="-12" dy="16" stdDeviation="24" flood-color="#0F172A" flood-opacity="0.14" />
+    </filter>
+
+    <!-- Subtle matte white-porcelain surface gradients -->
+    <linearGradient id="bgBase" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECEFF3" />
+      <stop offset="50%" stop-color="#F5F7FA" />
+      <stop offset="100%" stop-color="#E7EBF0" />
+    </linearGradient>
+
+    <linearGradient id="silkA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#F4F6F9" />
+      <stop offset="100%" stop-color="#E6EAEF" />
+    </linearGradient>
+
+    <linearGradient id="silkB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F7F8FA" />
+      <stop offset="100%" stop-color="#E9EDF2" />
+    </linearGradient>
+
+    <linearGradient id="silkC" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E8ECF1" />
+      <stop offset="45%" stop-color="#F8F9FB" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+
+    <linearGradient id="silkD" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="75%" stop-color="#F3F5F8" />
+      <stop offset="100%" stop-color="#E5E9EF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base canvas -->
+  <rect width="1920" height="1080" fill="url(#bgBase)" />
+
+  <!-- Layer 1: Mid-left sweeping silk wave -->
+  <g class="ribbon-1" filter="url(#shadowDown)">
+    <path d="M -220 220 C 260 290, 740 460, 1280 790 L 1280 1220 L -220 1220 Z" fill="url(#silkB)" />
+  </g>
+
+  <!-- Layer 2: Upper-mid curved fold sweeping left-to-center -->
+  <g class="ribbon-2" filter="url(#shadowDown)">
+    <path d="M -260 -180 L 1460 -180 L 1460 720 C 980 420, 480 260, -260 290 Z" fill="url(#silkA)" />
+  </g>
+
+  <!-- Layer 3: Large diagonal swooping sheet from top-left to mid-right -->
+  <g class="ribbon-3" filter="url(#shadowDiag)">
+    <path d="M 420 -200 L 2180 -200 L 2180 760 C 1680 780, 1340 660, 1140 500 C 880 290, 680 40, 420 -200 Z" fill="url(#silkC)" />
+  </g>
+
+  <!-- Layer 4: Upper-right sculpted curved bowl -->
+  <g class="ribbon-4" filter="url(#shadowDown)">
+    <path d="M 860 -220 L 2180 -220 L 2180 290 C 1760 365, 1260 335, 960 65 C 910 20, 880 -60, 860 -220 Z" fill="url(#silkD)" />
+  </g>
+
+  <!-- Layer 5: Top-right innermost overlapping silk fold -->
+  <g class="ribbon-5" filter="url(#shadowDown)">
+    <path d="M 1310 -220 L 2180 -220 L 2180 270 C 1840 260, 1540 120, 1310 -220 Z" fill="url(#silkA)" />
+  </g>
+
+  <!-- Layer 6: Lower-right grand sweeping hill -->
+  <g class="ribbon-6" filter="url(#shadowUp)">
+    <path d="M -220 820 C 180 910, 560 880, 940 720 C 1380 535, 1740 435, 2180 475 L 2180 1260 L -220 1260 Z" fill="url(#silkC)" />
+  </g>
+
+  <!-- Layer 7: Bottom-left foreground smooth curve -->
+  <g class="ribbon-7" filter="url(#shadowUp)">
+    <path d="M -240 930 C 180 860, 740 885, 1240 1180 L -240 1260 Z" fill="url(#silkD)" />
+  </g>
+</svg>

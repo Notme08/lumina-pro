@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .c-rib-1 {
+        transform-origin: 960px 480px;
+        animation: cGlide1 11s ease-in-out infinite alternate;
+      }
+      .c-rib-2 {
+        transform-origin: 1380px 220px;
+        animation: cGlide2 9.5s ease-in-out infinite alternate;
+      }
+      .c-rib-3 {
+        transform-origin: 1120px 800px;
+        animation: cGlide3 10.5s ease-in-out infinite alternate;
+      }
+      .c-rib-4 {
+        transform-origin: 420px 960px;
+        animation: cGlide4 12s ease-in-out infinite alternate;
+      }
+
+      @keyframes cGlide1 {
+        0%   { transform: translate(-35px, -20px) rotate(-1deg); }
+        100% { transform: translate(45px, 28px) rotate(1.1deg); }
+      }
+      @keyframes cGlide2 {
+        0%   { transform: translate(40px, -28px) rotate(1.3deg); }
+        100% { transform: translate(-50px, 32px) rotate(-1.3deg); }
+      }
+      @keyframes cGlide3 {
+        0%   { transform: translate(50px, 26px) rotate(1.1deg); }
+        100% { transform: translate(-55px, -30px) rotate(-1.2deg); }
+      }
+      @keyframes cGlide4 {
+        0%   { transform: translate(-45px, 24px) rotate(-1deg); }
+        100% { transform: translate(55px, -22px) rotate(1.2deg); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .c-rib-1, .c-rib-2, .c-rib-3, .c-rib-4 { animation: none; }
+      }
+    </style>
+
+    <filter id="cShadowDown" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+    <filter id="cShadowUp" x="-15%" y="-25%" width="130%" height="145%">
+      <feDropShadow dx="0" dy="-14" stdDeviation="20" flood-color="#0F172A" flood-opacity="0.08" />
+    </filter>
+
+    <linearGradient id="cBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2F4F7" />
+      <stop offset="50%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EEF1F5" />
+    </linearGradient>
+
+    <linearGradient id="cSilk1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#F6F8FA" />
+      <stop offset="100%" stop-color="#ECEFF3" />
+    </linearGradient>
+
+    <linearGradient id="cSilk2" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EDF0F4" />
+      <stop offset="50%" stop-color="#F9FAFC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#cBg)" />
+
+  <g class="c-rib-1" filter="url(#cShadowDown)">
+    <path d="M -260 -180 L 1460 -180 L 1460 700 C 980 410, 480 260, -260 290 Z" fill="url(#cSilk1)" />
+  </g>
+
+  <g class="c-rib-2" filter="url(#cShadowDown)">
+    <path d="M 860 -220 L 2180 -220 L 2180 300 C 1760 370, 1260 335, 960 65 C 910 20, 880 -60, 860 -220 Z" fill="url(#cSilk2)" />
+  </g>
+
+  <g class="c-rib-3" filter="url(#cShadowUp)">
+    <path d="M -220 820 C 180 910, 560 880, 940 720 C 1380 535, 1740 435, 2180 475 L 2180 1260 L -220 1260 Z" fill="url(#cSilk2)" />
+  </g>
+
+  <g class="c-rib-4" filter="url(#cShadowUp)">
+    <path d="M -240 930 C 180 860, 740 885, 1240 1180 L -240 1260 Z" fill="url(#cSilk1)" />
+  </g>
+</svg>
